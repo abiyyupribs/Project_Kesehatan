@@ -36,7 +36,9 @@ with tab1:
     st.divider()
     df_jurnal = pd.read_csv("referensi_jurnal.csv")
     st.dataframe(df_jurnal, use_container_width=True, hide_index=True)
-    st.bar_chart(df_jurnal, x="Penulis", y=["Stres_Sedang_Berat_Persen", "Tidur_Buruk_Persen"])
+
+    # INI YANG DIBENERIN BRAY: sesuaikan nama kolom sama referensi_jurnal.csv yang baru
+    st.bar_chart(df_jurnal, x="Peneliti", y=["Stres_Tinggi_Persen", "Tidur_Buruk_Persen"])
 
 # ==================== TAB 2: KUESIONER ====================
 with tab2:
@@ -67,6 +69,7 @@ with tab2:
         if nama_bersih == "" or None in (jawab_stres + jawab_cemas + jawab_depresi + jawab_tidur):
             st.warning("Pastikan nama sudah diisi dan semua pertanyaan sudah dijawab ya bray!")
         else:
+            # Proteksi CSV Injection biar input aneh di kolom nama nggak dieksekusi Excel
             if nama_bersih[0] in ["=", "+", "-", "@"]:
                 nama_bersih = "'" + nama_bersih
 

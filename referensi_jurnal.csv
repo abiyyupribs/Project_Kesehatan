@@ -1,4 +1,4 @@
-Jurnal,Penulis,Kampus,Responden,Alat_Ukur,Stres_Sedang_Berat_Persen,Tidur_Buruk_Persen,P_Value,Kesimpulan
-Jurnal 1,Yusfar & Prirahayu (2021),Universitas Bale Bandung,32,DASS-42 & PSQI,50.0,65.6,0.0001,Signifikan (hubungan kuat)
-Jurnal 2,"Halawiyah, Wibisono, & Faridah (2023)",Universitas Yatsi Madani,152,Kuesioner Stres & Tidur,94.7,96.7,0.000,Signifikan
-Jurnal 3,Andini dkk. (2021),FK Universitas Udayana,61,DASS-42 & PSQI,47.5,63.9,0.001,Signifikan
+Jurnal,Peneliti,Kampus,Jumlah_Mahasiswa,Stres_Tinggi_Persen,Tidur_Buruk_Persen,Hasil_Utama
+Jurnal 1,Yusfar & Prirahayu (2021),Univ. Bale Bandung,32,50.0,65.6,Terbukti berhubungan erat: separuh mahasiswa stres sedang dan 2 dari 3 orang tidurnya berantakan akibat skripsi.
+Jurnal 2,"Halawiyah, Wibisono, & Faridah (2023)",Univ. Yatsi Madani,152,94.7,96.7,Terbukti berhubungan nyata: hampir semua mahasiswa yang stres skripsi jam tidurnya ikut hancur.
+Jurnal 3,Andini dkk. (2021),FK Univ. Udayana,61,47.5,63.9,Terbukti berhubungan nyata: beban kuliah tingkat akhir dan skripsi bikin pola tidur mahasiswi terganggu.
