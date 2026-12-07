@@ -1,8 +1,13 @@
 # 🩺 Aplikasi Diagnosa Stres Akademik & Kualitas Tidur Mahasiswa
 
-Aplikasi web berbasis **Python** dan **Streamlit** untuk deteksi dini tingkat stres akademik (ESSA) dan kualitas tidur (PSQI), dilengkapi perbandingan data riset skripsi (40 mahasiswa semester 8 ITSKes ICMe Jombang, 2023).
+Aplikasi terminal (CLI) berbasis **Python** untuk deteksi dini tingkat stres, kecemasan, depresi (**DASS-42**) dan kualitas tidur (**PSQI**), dilengkapi perbandingan data rujukan 3 jurnal ilmiah.
 
-## Cara Menjalankan di Laptop
+## Cara Menjalankan di Terminal
 1. Install library yang dibutuhkan:
    ```bash
    pip install -r requirements.txt
+   ```
+2. Jalankan aplikasi:
+   ```bash
+   python main.py
+   ```
